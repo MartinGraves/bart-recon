@@ -1,0 +1,38 @@
+# ----------------------------
+# Core numerical stack
+# ----------------------------
+numpy>=1.22
+scipy>=1.8
+
+# ----------------------------
+# HDF5 / ISMRMRD
+# ----------------------------
+h5py>=3.8
+ismrmrd>=1.15
+
+# ----------------------------
+# Plotting and image handling
+# ----------------------------
+matplotlib>=3.7
+Pillow>=9.5
+
+# ----------------------------
+# GUI frameworks (choose ONE)
+# ----------------------------
+
+# Qt-based GUI (recommended)
+PyQt5>=5.15
+
+# Alternative Qt binding (comment PyQt5 if you use this instead)
+# PySide6>=6.4
+
+# ----------------------------
+# Interactive tools / widgets
+# ----------------------------
+pyqtgraph>=0.13
+
+# ----------------------------
+# Quality-of-life utilities
+# ----------------------------
+tqdm>=4.65
+rich>=13.0

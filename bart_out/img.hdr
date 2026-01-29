@@ -1,0 +1,8 @@
+# Dimensions
+256 256 6 1 1 1 1 1 1 1 1 1 1 1 1 1 
+# Command
+fft -i 3 kspace img 
+# Files
+ >img <kspace
+# Creator
+BART v0.9.00-1555-gc477455
